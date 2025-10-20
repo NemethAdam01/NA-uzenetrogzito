@@ -1,0 +1,8 @@
+C:\Users\NemethAdam\Desktop\NA_uzenetrogzito\uzenetrogzito\bin\Debug\uzenetrogzito.exe.config
+C:\Users\NemethAdam\Desktop\NA_uzenetrogzito\uzenetrogzito\bin\Debug\uzenetrogzito.exe
+C:\Users\NemethAdam\Desktop\NA_uzenetrogzito\uzenetrogzito\bin\Debug\uzenetrogzito.pdb
+C:\Users\NemethAdam\Desktop\NA_uzenetrogzito\uzenetrogzito\obj\Debug\uzenetrogzito.csproj.AssemblyReference.cache
+C:\Users\NemethAdam\Desktop\NA_uzenetrogzito\uzenetrogzito\obj\Debug\uzenetrogzito.csproj.CoreCompileInputs.cache
+C:\Users\NemethAdam\Desktop\NA_uzenetrogzito\uzenetrogzito\obj\Debug\uzenetrogzito.exe
+C:\Users\NemethAdam\Desktop\NA_uzenetrogzito\uzenetrogzito\obj\Debug\uzenetrogzito.pdb
+C:\Users\NemethAdam\Desktop\NA_uzenetrogzito\uzenetrogzito\obj\Debug\uzenetrogzito.exe.config
